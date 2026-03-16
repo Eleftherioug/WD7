@@ -105,3 +105,4 @@ console.log(
   " characters."
 );
 // Assignment completed
+// Pushed to Github
