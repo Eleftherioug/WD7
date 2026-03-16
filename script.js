@@ -104,3 +104,4 @@ console.log(
   longestFood.length +
   " characters."
 );
+// Assignment completed
